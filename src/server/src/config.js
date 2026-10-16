@@ -111,12 +111,10 @@ module.exports = {
                 '/api/org/migrate',
                 '/api/repo/create',
                 '/api/repo/remove',
-                '/api/repo/getAllAppAccess',
                 '/api/repo/update',
                 '/api/repo/migrate',
                 '/api/cla/getAll',
                 '/api/cla/upload',
-                '/api/github/getInstallationMeta',
             ],
             authenticated: [
                 '/api/cla/getSignedCLA',
@@ -135,9 +133,11 @@ module.exports = {
                 '/api/org/getGHOrgsForUser',
                 '/api/repo/check',
                 '/api/repo/getAll',
+                '/api/repo/getAllAppAccess',
                 '/api/webhook/get',
                 '/api/webhook/create',
                 '/api/webhook/remove',
+                '/api/github/getInstallationMeta',
             ]
         },
 
